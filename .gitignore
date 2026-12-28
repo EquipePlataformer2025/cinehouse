@@ -1,0 +1,31 @@
+# Dependências
+node_modules
+.pnp
+.pnp.js
+
+# Build e cache
+dist
+dist-ssr
+.vite
+.netlify
+*.local
+*.tsbuildinfo
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Testes e artefatos
+coverage
+playwright-report
+test-results
+e2e/screenshots
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
